@@ -1,0 +1,30 @@
+{
+  "name": "zenfocus",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "check:ts": "tsc --noEmit",
+    "check:rust": "node -e \"require('child_process').execSync('cargo check --manifest-path src-tauri/Cargo.toml',{stdio:'inherit',env:{...process.env,RUSTUP_TOOLCHAIN:'stable-x86_64-pc-windows-gnullvm'}})\"",
+    "verify": "npm run check:ts && npm run build && npm run check:rust",
+    "build:app": "node -e \"const cp=require('child_process'),fs=require('fs');cp.execSync('npx tauri build --no-bundle --ignore-version-mismatches',{stdio:'inherit',env:{...process.env,RUSTUP_TOOLCHAIN:'stable-x86_64-pc-windows-gnullvm'}});fs.copyFileSync('src-tauri/target/release/zenfocus.exe','ZenFocus.exe');fs.copyFileSync('src-tauri/target/release/WebView2Loader.dll','WebView2Loader.dll')\""
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.5.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

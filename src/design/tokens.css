@@ -1,0 +1,40 @@
+/* ZenFocus Design Tokens */
+:root {
+  --bg-glass: rgba(14, 17, 24, 0.62);
+  --bg-surface: rgba(255, 255, 255, 0.045);
+  --bg-surface-hover: rgba(255, 255, 255, 0.075);
+  --bg-surface-active: rgba(125, 211, 252, 0.13);
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.15);
+  --border-accent: rgba(125, 211, 252, 0.5);
+
+  --text-primary: rgba(248, 250, 252, 0.96);
+  --text-secondary: rgba(226, 232, 240, 0.78);
+  --text-muted: rgba(203, 213, 225, 0.56);
+
+  --accent: #7dd3fc;
+  --accent-solid: #38bdf8;
+  --accent-text: #082f49;
+  --ok: #4ade80;
+  --ok-soft: rgba(74, 222, 128, 0.14);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.14);
+  --danger: #f87171;
+
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace;
+
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+
+  --dur-fast: 140ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
